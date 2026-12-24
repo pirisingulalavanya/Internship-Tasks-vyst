@@ -1,3 +1,4 @@
+
 # Loan Approval Prediction
 
 ## Project Overview
@@ -22,7 +23,7 @@ This project uses Machine Learning to predict whether a loan application will be
 | Logistic Regression | 86.18% |
 | Random Forest | 82.11% |
 
-Logistic Regression was selected as the final model based on its overall evaluation performance.
+Logistic Regression was selected as the final model.
 
 ## Features
 - Applicant information input
@@ -32,28 +33,20 @@ Logistic Regression was selected as the final model based on its overall evaluat
 
 ## How to Run
 
-Install the required libraries:
+1. Install the required libraries:
 
-```bash
-pip install streamlit pandas scikit-learn joblib
-```
+   pip install streamlit pandas scikit-learn joblib
 
-Run the application:
+2. Run the application:
 
-```bash
-streamlit run app.py
-```
+   streamlit run app.py
 
 ## Project Structure
 
-```text
-Loan-Approval-Prediction/
-├── app.py
-├── README.md
-├── loan_model.pkl
-├── loan_preprocessor.pkl
-└── random_forest_model.pkl
-```
+- app.py: Streamlit application
+- loan_model.pkl: Trained Logistic Regression model
+- loan_preprocessor.pkl: Preprocessing pipeline
+- random_forest_model.pkl: Trained Random Forest model
 
 ## Note
 This is an educational machine learning project. Predictions are not actual bank loan decisions.
